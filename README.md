@@ -2,7 +2,7 @@
   <img src="github-profile-cover.jpeg" width="auto" height="auto" alt="Cover Image">
 </p>
 
-![Profile views](https://gh-counter.ramazancetinkaya.workers.dev)
+![Profile views](https://gh-counter.ramazancetinkaya.workers.dev/?username=ramazancetinkaya)
 
 <div align="center">
 
