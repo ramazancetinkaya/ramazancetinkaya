@@ -2,12 +2,9 @@
   <img src="github-profile-cover.jpeg" width="auto" height="auto" alt="Cover Image">
 </p>
 
-![Profile views](https://gh-counter.ramazancetinkaya.workers.dev/?username=ramazancetinkaya&style=flat&color=blue&label=views&format=full)
-
 <div align="center">
 
-  <img src="https://komarev.com/ghpvc/?username=ramazancetinkaya&label=Profile%20Views&color=6366f1&style=for-the-badge" alt="ramazancetinkaya" /> 
-
+  ![Profile views](https://gh-counter.ramazancetinkaya.workers.dev/?username=ramazancetinkaya&style=for-the-badge&color=blue&mode=normal&label=profile-views&format=full)
   <a href="https://github.com/ramazancetinkaya?tab=followers">
     <img src="https://img.shields.io/github/followers/ramazancetinkaya?label=Followers&style=for-the-badge&logo=github&color=f59e0b&logoColor=white" alt="GitHub Followers">
   </a>
