@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="" width="auto" height="auto" alt="Cover Image">
+  <img src="rc_logo_cover.jpeg" width="auto" height="auto" alt="Logo Cover Image">
 </p>
 
 <div align="center">
